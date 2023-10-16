@@ -1,5 +1,4 @@
-# Certificate Issuance and Verification Platform - TechEd
-
+# About
 TechEd Academy's Certificate Issuance and Verification Platform is a cutting-edge system designed to securely issue and validate digital certificates for our students. Students who successfully complete TechEd Academy courses receive digital certificates that are digitally signed, making them tamper-proof and highly reliable. The platform also provides an API for whitelisted organizations to verify the authenticity of these certificates, bolstering trust in the professional world
 
 ## Table of Contents
